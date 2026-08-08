@@ -3,7 +3,7 @@
 #include <climits>
 using namespace std;
 //problem LINK 
-//https://cses.fi/problemset/result/18269083/
+//https://cses.fi/problemset/task/1637/
  vector<int> dp;
 vector<int> Dig(int n){
     vector<int> v;
